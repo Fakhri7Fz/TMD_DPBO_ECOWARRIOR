@@ -1,6 +1,22 @@
 # Compiled class file
 *.class
 
+# Build output folders
+out/
+build/
+target/
+
+# IDE files (IntelliJ IDEA)
+.idea/
+*.iml
+
+# Local database config (credentials)
+config/db.properties
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
 # Log file
 *.log
 
@@ -12,6 +28,7 @@
 
 # Package Files #
 *.jar
+!lib/mysql-connector-j.jar
 *.war
 *.nar
 *.ear

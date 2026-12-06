@@ -1,0 +1,5 @@
+# Salin file ini menjadi config/db.properties jika konfigurasi MySQL lokal berbeda.
+# Jika file config/db.properties tidak ada, aplikasi memakai konfigurasi default XAMPP lokal.
+db.url=jdbc:mysql://localhost:3306/dbecowarrior?useSSL=false&serverTimezone=Asia/Jakarta&allowPublicKeyRetrieval=true
+db.user=root
+db.password=

@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch ECO WARRIOR",
+            "request": "launch",
+            "mainClass": "ecowarrior.Main",
+            "classPaths": [
+                "out",
+                "lib/mysql-connector-j.jar"
+            ]
+        }
+    ]
+}
