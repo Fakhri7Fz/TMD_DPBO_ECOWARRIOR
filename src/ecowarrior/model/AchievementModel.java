@@ -10,6 +10,9 @@ import java.util.logging.Level;
 import java.util.logging.Logger;
 
 /**
+ * File: AchievementModel.java — Kelas AchievementModel.
+ * Peran: Model — implementasi penyimpanan melalui JDBC.
+ *
  * Model yang menangani seluruh akses data pada tabel "tachievement".
  * Dalam arsitektur MVP, hanya class Model ini yang boleh menjalankan query SQL;
  * View tidak pernah mengakses database atau class ini secara langsung.

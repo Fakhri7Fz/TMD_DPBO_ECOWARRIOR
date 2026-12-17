@@ -17,7 +17,13 @@ import javax.sound.sampled.LineEvent;
 import javax.sound.sampled.LineUnavailableException;
 import javax.sound.sampled.UnsupportedAudioFileException;
 
-/** Memiliki semua Clip. Pemuatan, playback, dan pelepasan resource berjalan pada satu worker. */
+/**
+ * File: AudioManager.java — Kelas AudioManager.
+ * Peran: Layanan pendukung audio, bukan lapisan MVP.
+ *
+ * Menerima permintaan musik dan efek dari Presenter. Mengelola Clip pada satu
+ * worker agar pemuatan, playback, dan pelepasan resource tidak menahan EDT.
+ */
 public final class AudioManager {
     /** Konteks musik yang dipilih Presenter saat berpindah antara menu dan gameplay. */
     public enum Music { MENU, BATTLE }

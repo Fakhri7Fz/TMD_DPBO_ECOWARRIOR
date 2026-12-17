@@ -1,6 +1,9 @@
 package ecowarrior.model;
 
 /**
+ * File: Projectile.java — Kelas Projectile.
+ * Peran: Entitas Model — proyektil air.
+ *
  * Merepresentasikan proyektil air yang ditembakkan oleh Eco Warrior.
  * Proyektil bergerak lurus (non-homing) menuju koordinat target saat klik dilakukan.
  * Jika target berpindah sebelum proyektil tiba di koordinat tujuan, serangan dapat meleset.

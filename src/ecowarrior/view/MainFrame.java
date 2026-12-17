@@ -28,9 +28,11 @@ import javax.swing.KeyStroke;
 import javax.swing.WindowConstants;
 
 /**
- * JFrame utama aplikasi ECO WARRIOR yang mengimplementasikan AppViewContract.
- * Bertugas mengelola perpindahan panel (Menu Awal dan Gameplay) menggunakan CardLayout
- * serta menampilkan pesan error dan layar Game Over sesuai perintah Presenter.
+ * File: MainFrame.java — Kelas MainFrame.
+ * Peran: View — jendela utama dan implementasi AppViewContract.
+ *
+ * Mengganti kartu menu, gameplay, dan hasil sesuai AppViewContract; juga menangani
+ * layar penuh dan meneruskan penutupan jendela lewat GameActions. Tidak menyimpan skor.
  */
 public class MainFrame extends JFrame implements AppViewContract {
     private static final String CARD_MENU = "MENU";

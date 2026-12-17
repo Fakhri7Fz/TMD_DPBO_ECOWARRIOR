@@ -21,7 +21,13 @@ import javax.swing.JLabel;
 import javax.swing.JPanel;
 import javax.swing.SwingConstants;
 
-/** Hanya menampilkan hasil dan meneruskan input tombol ke Presenter. */
+/**
+ * File: GameOverPanel.java — Kelas GameOverPanel.
+ * Peran: View — layar hasil sesi.
+ *
+ * Menampilkan snapshot hasil sesi dan latar arena terakhir. Tombol mengikuti
+ * status simpan dari Presenter, lalu meneruskan aksi melalui GameActions.
+ */
 final class GameOverPanel extends JPanel {
     private static final Color LIME = new Color(196, 243, 121);
     private static final Color INK = new Color(17, 35, 27);

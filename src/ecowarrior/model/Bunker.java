@@ -1,9 +1,11 @@
 package ecowarrior.model;
 
 /**
- * Merepresentasikan bunker penghasil unit (Warrior atau Destroyer) pada arena grid.
- * Bunker bertanggung jawab melacak jeda waktu respawn agar unit pengganti
- * hanya muncul setelah delay tertentu dan tidak melebihi batas maksimum unit hidup.
+ * File: Bunker.java — Kelas Bunker.
+ * Peran: Entitas Model — bunker dan pewaktu respawn.
+ *
+ * Menyimpan posisi, kubu, batas populasi, dan jeda respawn. Bunker memeriksa kapan
+ * respawn boleh dicoba; GameWorld memilih petak spawn dan membuat unit.
  */
 public class Bunker {
     public enum Side {

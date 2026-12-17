@@ -17,10 +17,12 @@ import java.util.logging.Level;
 import java.util.logging.Logger;
 
 /**
- * Pengelola koneksi JDBC menuju database MySQL/MariaDB "dbecowarrior".
- * Tanggung jawab class ini dipisahkan dari operasi CRUD agar konfigurasi
- * koneksi
- * terpusat di satu tempat dan mudah diubah tanpa menyentuh query SQL.
+ * File: DatabaseConnection.java — Kelas DatabaseConnection.
+ * Peran: Infrastruktur Model — penyedia koneksi JDBC.
+ *
+ * Memilih URL, pengguna, dan password JDBC dari environment variable, file lokal,
+ * atau default, sesuai prioritas per pengaturan. AchievementModel memakai koneksi
+ * ini untuk menjalankan query; DatabaseConnection tidak mengatur data leaderboard.
  */
 public class DatabaseConnection {
     private static final Logger LOGGER = Logger.getLogger(DatabaseConnection.class.getName());

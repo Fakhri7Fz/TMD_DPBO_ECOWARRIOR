@@ -5,7 +5,12 @@ import ecowarrior.model.GameSnapshot.GridPos;
 import java.util.ArrayDeque;
 import java.util.function.BiPredicate;
 
-/** BFS empat arah: yang dicari adalah tile pijakan di samping patch, bukan patch itu sendiri. */
+/**
+ * File: GrassTargeting.java — Kelas GrassTargeting.
+ * Peran: Helper Model — rute Destroyer menuju rumput.
+ *
+ * BFS empat arah: yang dicari adalah tile pijakan di samping patch, bukan patch itu sendiri.
+ */
 final class GrassTargeting {
     private static final Facing[] DIRECTIONS = Facing.values();
 

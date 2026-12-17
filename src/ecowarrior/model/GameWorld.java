@@ -13,6 +13,9 @@ import java.util.Set;
 import java.util.function.BiPredicate;
 
 /**
+ * File: GameWorld.java — Kelas GameWorld.
+ * Peran: Model — aturan dan keadaan simulasi.
+ *
  * Pusat simulasi dan aturan gameplay ECO WARRIOR (murni tanpa ketergantungan Swing/DB).
  *
  * Seluruh method publik yang membaca atau mengubah state dilindungi oleh "synchronized"
@@ -123,6 +126,7 @@ public class GameWorld implements GameSimulation {
     @Override
     public synchronized void resetWorld(ArenaRules rules) {
         arenaRules = Objects.requireNonNull(rules);
+        // Peta yang dipakai sesi ini dihitung dari layout sebelum unit dan rumput awal ditempatkan.
         playable = findPlayableRegion();
         warriors.clear();
         destroyers.clear();
@@ -185,6 +189,7 @@ public class GameWorld implements GameSimulation {
             spawnUnitNearBunker(destroyerBunker);
         }
 
+        // 4. Perbarui terrain, lalu beri Destroyer kesempatan bergerak atau menyiapkan penyalaan.
         updateTerrain(deltaTime);
         updateDestroyers(deltaTime);
 
@@ -325,7 +330,6 @@ public class GameWorld implements GameSimulation {
         return fires.size();
     }
 
-    /** Dikonsumsi setiap tick, terlepas dari jadwal rendering Swing. */
     /** Mengambil dan mengosongkan jenis kejadian tertunda secara atomik agar Presenter tidak memicu audio dua kali. */
     @Override
     public synchronized Set<GameEvent> drainEvents() {
@@ -466,6 +470,7 @@ public class GameWorld implements GameSimulation {
         return true;
     }
 
+    /** Membuat api hanya untuk Destroyer hidup dengan aksi selesai dan target yang masih berupa rumput. */
     private void completeIgnitions() {
         for (Destroyer destroyer : destroyers) {
             if (!destroyer.isAlive() || !destroyer.isIgnitionReady(DESTROYER_BURN_DURATION_SECONDS)) {
@@ -505,6 +510,7 @@ public class GameWorld implements GameSimulation {
         }
     }
 
+    /** Menguji lintasan per tick; satu tembakan dapat mengenai satu Destroyer atau satu titik api. */
     private void updateProjectiles(double deltaTime) {
         for (Projectile p : projectiles) {
             if (!p.isActive()) {

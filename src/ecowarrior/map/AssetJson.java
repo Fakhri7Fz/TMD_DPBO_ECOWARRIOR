@@ -9,6 +9,9 @@ import java.util.List;
 import java.util.Map;
 
 /**
+ * File: AssetJson.java — Kelas AssetJson.
+ * Peran: Pembaca konfigurasi JSON untuk paket pendukung map.
+ *
  * Pembaca JSON sederhana untuk manifest dan layout aset, tanpa dependensi eksternal.
  * Objek dan array bersarang dibaca secara rekursif sesuai tipe nilai yang ditemukan.
  */

@@ -6,6 +6,9 @@ import ecowarrior.model.GameSnapshot;
 import java.util.List;
 
 /**
+ * File: AppViewContract.java — Interface AppViewContract.
+ * Peran: Kontrak output yang dipakai Presenter untuk mengarahkan View.
+ *
  * Kontrak komunikasi dari Presenter ke View.
  * Dengan interface ini, Presenter tidak perlu bergantung pada detail komponen Swing tertentu,
  * dan View tetap pasif (hanya menjalankan perintah tampilan dari Presenter).

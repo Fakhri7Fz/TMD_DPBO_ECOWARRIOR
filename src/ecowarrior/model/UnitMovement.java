@@ -3,6 +3,9 @@ package ecowarrior.model;
 import ecowarrior.model.GameSnapshot.Facing;
 
 /**
+ * File: UnitMovement.java — Kelas UnitMovement.
+ * Peran: Komponen Model — gerak dan keadaan animasi unit.
+ *
  * Gerak satu langkah dari pusat tile ke pusat tile tetangga.
  * Koordinat kontinu diukur dalam tile: pusat tile (0, 0) adalah (0.5, 0.5).
  */

@@ -12,8 +12,11 @@ import javax.swing.JPanel;
 import javax.swing.SwingConstants;
 
 /**
- * Layar placeholder sementara untuk membuktikan transisi dari Menu Awal menuju Gameplay
- * pada Tahap 1 telah berjalan melalui Presenter.
+ * File: GameplayPlaceholderPanel.java — Kelas GameplayPlaceholderPanel.
+ * Peran: View — layar cadangan.
+ *
+ * Menampilkan nama pemain jika MenuPresenter belum terhubung ke pengendali sesi.
+ * Panel tidak menjalankan simulasi dan meneruskan tombol kembali melalui MenuActions.
  */
 public class GameplayPlaceholderPanel extends JPanel {
     private final JLabel playerLabel;

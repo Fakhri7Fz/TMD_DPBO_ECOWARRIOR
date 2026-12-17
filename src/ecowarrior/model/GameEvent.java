@@ -1,6 +1,9 @@
 package ecowarrior.model;
 
 /**
+ * File: GameEvent.java — Enum GameEvent.
+ * Peran: Data keluaran Model untuk kejadian simulasi.
+ *
  * Kejadian simulasi untuk pemicu audio, terpisah dari snapshot rendering.
  * GameWorld menghimpun jenis kejadian dalam set sehingga jenis yang berulang
  * sebelum dibaca Presenter tidak selalu menghasilkan efek suara terpisah.

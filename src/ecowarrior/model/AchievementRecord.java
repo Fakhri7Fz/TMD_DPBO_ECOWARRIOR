@@ -1,6 +1,9 @@
 package ecowarrior.model;
 
 /**
+ * File: AchievementRecord.java — Kelas AchievementRecord.
+ * Peran: DTO Model untuk data leaderboard.
+ *
  * Representasi satu baris data pada tabel tachievement.
  * Class ini hanya berfungsi sebagai pembawa data (DTO) antara Model, Presenter, dan View
  * agar layer lain tidak perlu berinteraksi langsung dengan ResultSet SQL.

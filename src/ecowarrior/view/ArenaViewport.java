@@ -4,6 +4,9 @@ import ecowarrior.map.ArenaTheme;
 import java.awt.Point;
 
 /**
+ * File: ArenaViewport.java — Record ArenaViewport.
+ * Peran: Helper View — area render dan pemetaan klik.
+ *
  * Persegi panjang terpusat yang dipakai bersama oleh renderer dan pemetaan klik.
  * Area kosong di sekitarnya adalah letterbox, bukan area simulasi.
  */

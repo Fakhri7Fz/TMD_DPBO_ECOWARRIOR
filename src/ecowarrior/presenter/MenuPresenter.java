@@ -11,6 +11,9 @@ import java.util.List;
 import javax.swing.SwingUtilities;
 
 /**
+ * File: MenuPresenter.java — Kelas MenuPresenter.
+ * Peran: Presenter — koordinator menu dan leaderboard.
+ *
  * Presenter untuk layar menu awal.
  * Bertanggung jawab menjadi perantara antara View (MenuPanel/MainFrame) dan Model (AchievementStore):
  * memuat leaderboard, memvalidasi username, memastikan username baru hanya dibuat saat Play diklik,

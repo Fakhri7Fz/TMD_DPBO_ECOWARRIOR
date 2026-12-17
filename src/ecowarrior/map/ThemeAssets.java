@@ -21,6 +21,9 @@ import java.util.logging.Logger;
 import javax.imageio.ImageIO;
 
 /**
+ * File: ThemeAssets.java — Kelas ThemeAssets.
+ * Peran: Pemuatan aset dan konfigurasi map, bukan lapisan MVP.
+ *
  * Membaca paket tema saat startup dan memisahkan hasilnya menjadi gambar untuk View
  * serta aturan layout untuk Model. Render dan pergantian sesi tidak membaca ulang berkas tema.
  */
@@ -123,6 +126,7 @@ public final class ThemeAssets {
                 List<Decoration> decorations = new ArrayList<>();
                 addDecorations(layout, "decals", decorations, cells);
                 addDecorations(layout, "props", decorations, cells);
+                // Simpan footprint logis terpisah dari gambar agar collision tidak dihitung saat render.
                 pack.footprints.put(theme, cells);
                 // Layout contoh mengasumsikan letak dan ukuran bunker yang berbeda.
                 // Renderer menempatkan gambar sembilan petak pada bunker Eco yang sebenarnya.
@@ -164,6 +168,7 @@ public final class ThemeAssets {
                     String key = (String) overlay.get("key");
                     BufferedImage sprite = image(key).getSubimage(sourceX, sourceY, TILE, TILE);
                     g.drawImage(sprite, col * TILE, row * TILE, null);
+                    // Petak yang tidak cocok untuk rumput belum tentu menghalangi unit; cek keduanya terpisah.
                     if (incompatibleTerrain(key)) {
                         pack.grassAllowed[row][col] = false;
                     }

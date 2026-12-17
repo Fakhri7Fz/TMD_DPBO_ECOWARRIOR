@@ -5,7 +5,12 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 
-/** State dan waktu pemulihan per tile; dimutasi hanya di bawah lock GameWorld. */
+/**
+ * File: TerrainGrid.java — Kelas TerrainGrid.
+ * Peran: Komponen Model — kondisi terrain per petak.
+ *
+ * State dan waktu pemulihan per tile; dimutasi hanya di bawah lock GameWorld.
+ */
 final class TerrainGrid {
     private static final int MIN_PATCH_DISTANCE = 3;
 

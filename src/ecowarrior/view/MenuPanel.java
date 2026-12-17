@@ -36,7 +36,13 @@ import javax.swing.table.DefaultTableCellRenderer;
 import javax.swing.table.DefaultTableModel;
 import javax.swing.table.JTableHeader;
 
-/** Menampilkan menu dan leaderboard; tindakan pemain diteruskan ke Presenter melalui MenuActions. */
+/**
+ * File: MenuPanel.java — Kelas MenuPanel.
+ * Peran: View — menu awal dan leaderboard.
+ *
+ * Menampilkan form username, tombol menu, dan data leaderboard yang diberikan
+ * Presenter. MenuActions menyalurkan input tanpa membuka akses ke Model.
+ */
 public class MenuPanel extends JPanel {
     private static final Logger LOGGER = Logger.getLogger(MenuPanel.class.getName());
     private static final String BACKGROUND_PATH = "eco_warrior_assets/assets/backgrounds/main_menu_bg.png";

@@ -4,14 +4,12 @@ import ecowarrior.model.GameSimulation;
 import java.util.Objects;
 
 /**
- * Komponen pengatur siklus simulasi permainan (Game Loop) yang berjalan pada worker thread,
- * terpisah dari Swing Event Dispatch Thread (EDT).
+ * File: GameLoop.java — Kelas GameLoop.
+ * Peran: Worker yang dikoordinasikan Presenter untuk memajukan Model.
  *
- * GameLoop bertugas menghitung deltaTime secara berkala (~30 FPS), memanggil pembaruan
- * simulasi pada GameWorld, lalu memberi tahu Presenter melalui callback agar tampilan
- * dapat diperbarui secara aman melalui EDT.
- *
- * Class ini tidak boleh mengakses komponen Swing atau database secara langsung.
+ * Menjalankan Runnable pada worker dengan sasaran 30 tick per detik. Setiap tick
+ * mengukur selang waktu monoton, membatasi deltaTime, memanggil GameSimulation,
+ * lalu memberi tahu GamePresenter melalui callback. Loop tidak merender atau menjalankan SQL.
  */
 public class GameLoop implements Runnable {
     public static final int TARGET_FPS = 30;
@@ -96,6 +94,7 @@ public class GameLoop implements Runnable {
                     deltaTime = MAX_DELTA_SECONDS;
                 }
 
+                // Model menerima waktu dalam detik; callback baru berjalan setelah update selesai.
                 gameWorld.update(deltaTime);
 
                 if (!running || Thread.currentThread().isInterrupted()) {
@@ -106,6 +105,7 @@ public class GameLoop implements Runnable {
                     onTickCallback.run();
                 }
 
+                // Kurangi waktu kerja tick dari interval target agar jeda tidak ditambahkan penuh di setiap tick.
                 long elapsedNanos = System.nanoTime() - currentTimeNanos;
                 long sleepNanos = TICK_INTERVAL_NANOS - elapsedNanos;
                 if (sleepNanos > 0L) {

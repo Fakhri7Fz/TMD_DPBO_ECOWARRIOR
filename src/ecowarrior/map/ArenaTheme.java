@@ -3,6 +3,9 @@ package ecowarrior.map;
 import java.util.random.RandomGenerator;
 
 /**
+ * File: ArenaTheme.java — Enum ArenaTheme.
+ * Peran: Konfigurasi tema dan geometri arena, bukan lapisan MVP.
+ *
  * Tema menentukan aset dan bentuk arena. Aturan gerak, pertarungan, dan skor
  * tetap dijalankan oleh GameWorld yang sama.
  */

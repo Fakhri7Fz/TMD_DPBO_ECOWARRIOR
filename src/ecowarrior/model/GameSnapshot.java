@@ -5,6 +5,9 @@ import java.util.Collections;
 import java.util.List;
 
 /**
+ * File: GameSnapshot.java — Kelas GameSnapshot.
+ * Peran: DTO Model — data sesi yang diteruskan Presenter ke View.
+ *
  * Data Transfer Object (DTO) yang bersifat immutable untuk mengirim kondisi permainan
  * dari GameWorld ke View (melalui GamePresenter).
  *

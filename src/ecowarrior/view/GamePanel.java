@@ -31,6 +31,9 @@ import javax.swing.JPanel;
 import javax.swing.KeyStroke;
 
 /**
+ * File: GamePanel.java — Kelas GamePanel.
+ * Peran: View — layar gameplay.
+ *
  * Panel gameplay ECO WARRIOR dengan pendekatan MVP Strict Passive View.
  *
  * Tanggung jawab:
@@ -307,6 +310,7 @@ public class GamePanel extends JPanel {
                 @Override
                 public void mousePressed(MouseEvent e) {
                     // Klik pada letterbox tidak dikirim ke Presenter sebagai serangan.
+                    // Gunakan viewport yang sama dengan render agar klik akurat saat ukuran panel berubah.
                     Point cell = viewport().cellAt(e.getX(), e.getY());
                     if (presenter != null && cell != null) {
                         presenter.onArenaCellClicked(cell.x, cell.y);
@@ -334,6 +338,7 @@ public class GamePanel extends JPanel {
             Graphics2D g2d = (Graphics2D) g.create();
             try {
                 ArenaViewport viewport = viewport();
+                // Perbesar buffer logis tanpa mengaburkan tepi piksel sprite.
                 g2d.setRenderingHint(RenderingHints.KEY_INTERPOLATION, RenderingHints.VALUE_INTERPOLATION_NEAREST_NEIGHBOR);
                 g2d.drawImage(buffer, viewport.x(), viewport.y(), viewport.width(), viewport.height(), null);
             } finally {

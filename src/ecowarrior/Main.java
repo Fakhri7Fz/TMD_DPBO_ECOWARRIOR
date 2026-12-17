@@ -18,6 +18,9 @@ import javax.swing.SwingUtilities;
  */
 
 /**
+ * File: Main.java — Kelas Main.
+ * Peran: Titik perakitan (composition root), di luar tiga lapisan MVP.
+ *
  * Kelas Main sebagai titik masuk utama aplikasi ECO WARRIOR.
  * Bertugas merakit seluruh komponen MVP (Model, View, Presenter) dan memastikan seluruh GUI Swing
  * dijalankan pada Event Dispatch Thread (EDT) melalui SwingUtilities.invokeLater().

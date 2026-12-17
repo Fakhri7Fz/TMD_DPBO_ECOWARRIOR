@@ -22,8 +22,12 @@ import java.util.logging.Logger;
 import javax.swing.SwingUtilities;
 
 /**
- * Presenter gameplay: menerjemahkan input menjadi perintah Model dan mengirim snapshot ke View.
- * Perubahan fase sesi diserialkan di EDT; simulasi, audio, dan penyimpanan berjalan di worker.
+ * File: GamePresenter.java — Kelas GamePresenter.
+ * Peran: Presenter — koordinator sesi permainan.
+ *
+ * Menerima input lewat GameActions, memanggil GameSimulation, lalu mengirim
+ * snapshot dan transisi layar melalui AppViewContract. Fase sesi diubah di EDT;
+ * simulasi, pemutaran audio, dan penyimpanan hasil memakai worker masing-masing.
  */
 public class GamePresenter implements GameActions, GameSessionControl {
     private static final Logger LOGGER = Logger.getLogger(GamePresenter.class.getName());
@@ -141,6 +145,7 @@ public class GamePresenter implements GameActions, GameSessionControl {
         });
     }
 
+    /** Mereset Model dan menampilkan snapshot awal sebelum mulai menjalankan worker sesi. */
     private void beginSession(String username) {
         // Generator tema terpisah dari simulasi; resize dan render tidak mengundi ulang tema.
         ArenaTheme theme = ArenaTheme.select(themeRandom);
@@ -177,6 +182,7 @@ public class GamePresenter implements GameActions, GameSessionControl {
         return fired;
     }
 
+    /** Callback worker: baca event tiap tick, tetapi batasi snapshot yang mengantre di EDT. */
     private void onLoopTick(Session source) {
         if (phase != Phase.PLAYING || session != source) {
             return;
@@ -264,6 +270,7 @@ public class GamePresenter implements GameActions, GameSessionControl {
         runOnEdt(() -> finishSession(gameWorld.isGameOver()));
     }
 
+    /** Meminta loop berhenti dan menjadwalkan penyimpanan sekali untuk sesi yang masih aktif. */
     private void finishSession(boolean showResults) {
         if (phase != Phase.PLAYING) {
             return;
@@ -277,6 +284,7 @@ public class GamePresenter implements GameActions, GameSessionControl {
         new Thread(() -> saveSession(completed, showResults), "EcoWarrior-SaveSession").start();
     }
 
+    /** Berjalan di worker simpan agar menunggu loop dan menjalankan SQL tidak memblokir EDT. */
     private void saveSession(Session completed, boolean showResults) {
         // Jangan ambil snapshot akhir atau izinkan reset sebelum worker simulasi berhenti.
         boolean interrupted = false;
@@ -340,6 +348,7 @@ public class GamePresenter implements GameActions, GameSessionControl {
         }
     }
 
+    /** Membuka menu setelah callback pemuatan leaderboard, jika aplikasi belum ditutup. */
     private void returnToMenu() {
         phase = Phase.RETURNING;
         refreshLeaderboard.accept(() -> runOnEdt(() -> {

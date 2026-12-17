@@ -3,9 +3,11 @@ package ecowarrior.model;
 import ecowarrior.model.GameSnapshot.GridPos;
 
 /**
- * Merepresentasikan unit Destroyer pada arena berbasis grid.
- * Destroyer bergerak menuju patch rumput, menyalakannya dari tile tetangga,
- * dan mati jika terkena proyektil air.
+ * File: Destroyer.java — Kelas Destroyer.
+ * Peran: Entitas Model — unit kubu Destroyer.
+ *
+ * Menyimpan status hidup, gerak, target rumput, serta waktu cooldown dan progres penyalaan.
+ * GameWorld memilih rute dan membuat api hanya jika aksi selesai dan target masih valid.
  */
 public class Destroyer {
     private final UnitMovement movement;

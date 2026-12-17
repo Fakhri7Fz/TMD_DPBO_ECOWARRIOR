@@ -4,6 +4,9 @@ import java.util.Objects;
 import java.util.function.BiPredicate;
 
 /**
+ * File: ArenaRules.java — Record ArenaRules.
+ * Peran: Konfigurasi Model — batas statis layout.
+ *
  * Aturan layout yang tetap selama satu sesi. GameWorld memeriksa unit, bunker,
  * proyektil, dan status terrain secara terpisah dari aturan ini.
  *

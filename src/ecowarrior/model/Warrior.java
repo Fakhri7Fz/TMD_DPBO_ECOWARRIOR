@@ -1,9 +1,11 @@
 package ecowarrior.model;
 
 /**
- * Merepresentasikan unit Eco Warrior pada arena berbasis grid.
- * Warrior bergerak otomatis 4 arah, mati jika menginjak tile Fire,
- * dan menembakkan proyektil air hanya ketika diperintahkan oleh klik pemain.
+ * File: Warrior.java — Kelas Warrior.
+ * Peran: Entitas Model — unit Eco Warrior.
+ *
+ * Menyimpan status hidup dan mendelegasikan posisi serta animasi ke UnitMovement.
+ * GameWorld mengatur patroli, memeriksa kontak dengan api, dan menerima perintah serangan.
  */
 public class Warrior {
     // Komposisi: UnitMovement menyimpan posisi dan animasi; GameWorld menentukan gerakan dan tembakan.
