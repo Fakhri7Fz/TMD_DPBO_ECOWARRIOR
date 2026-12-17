@@ -12,9 +12,10 @@ import java.util.random.RandomGenerator;
 import javax.swing.SwingUtilities;
 
 /*
- * Saya Fakhri Fauzan sebagai manusia yang berTuhan, saya mengerjakan evaluasi Tugas Masa Depan
- * dalam mata kuliah Desain dan Pemrograman Berorientasi Objek untuk keberkahanNya maka
- * saya tidak melakukan kecurangan seperti yang telah dispesifikasikan. Aamiin.
+ * Saya Fakhri Fauzan dengan NIM 2501536 sebagai manusia yang berTuhan, saya mengerjakan
+ * evaluasi Tugas Masa Depan dalam mata kuliah Desain dan Pemrograman Berorientasi Objek
+ * untuk keberkahanNya maka saya tidak melakukan kecurangan seperti yang telah dispesifikasikan.
+ * Aamiin.
  */
 
 /**
