@@ -38,6 +38,10 @@ public class DatabaseConnection {
     private final String user;
     private final String password;
 
+    /**
+     * Menentukan URL, pengguna, dan kata sandi tanpa membuka koneksi.
+     * Setiap pengaturan memakai environment variable nonkosong, lalu file properti, lalu nilai bawaan.
+     */
     public DatabaseConnection() {
         Properties props = loadProperties();
 
@@ -61,6 +65,7 @@ public class DatabaseConnection {
         }
     }
 
+    // Gunakan driver pada classpath terlebih dahulu. DriverShim hanya diperlukan bila JAR dimuat terpisah.
     private synchronized void ensureDriverLoaded() throws SQLException {
         if (driverLoaded) {
             return;

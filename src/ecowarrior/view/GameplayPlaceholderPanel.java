@@ -1,6 +1,6 @@
 package ecowarrior.view;
 
-import ecowarrior.presenter.MenuPresenter;
+import ecowarrior.presenter.MenuActions;
 import java.awt.BorderLayout;
 import java.awt.Dimension;
 import java.awt.FlowLayout;
@@ -17,8 +17,9 @@ import javax.swing.SwingConstants;
  */
 public class GameplayPlaceholderPanel extends JPanel {
     private final JLabel playerLabel;
-    private MenuPresenter presenter;
+    private MenuActions presenter;
 
+    /** Menyiapkan layar cadangan untuk alur tanpa GamePresenter; panel ini tidak menjalankan simulasi. */
     public GameplayPlaceholderPanel() {
         setLayout(new BorderLayout(16, 16));
         setBorder(BorderFactory.createEmptyBorder(32, 32, 32, 32));
@@ -44,10 +45,11 @@ public class GameplayPlaceholderPanel extends JPanel {
         add(bottomPanel, BorderLayout.SOUTH);
     }
 
-    public void setPresenter(MenuPresenter presenter) {
+    public void setPresenter(MenuActions presenter) {
         this.presenter = presenter;
     }
 
+    /** Menampilkan nama dari Presenter tanpa memeriksa atau menulis database. */
     public void setActiveUsername(String username) {
         playerLabel.setText("Pemain aktif: " + username);
     }

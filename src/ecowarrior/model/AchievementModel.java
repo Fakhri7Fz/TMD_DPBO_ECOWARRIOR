@@ -14,11 +14,12 @@ import java.util.logging.Logger;
  * Dalam arsitektur MVP, hanya class Model ini yang boleh menjalankan query SQL;
  * View tidak pernah mengakses database atau class ini secara langsung.
  */
-public class AchievementModel {
+public class AchievementModel implements AchievementStore {
     private static final Logger LOGGER = Logger.getLogger(AchievementModel.class.getName());
 
     private final DatabaseConnection dbConnection;
 
+    /** Menerima penyedia koneksi. Koneksi baru dibuka ketika operasi SQL dijalankan. */
     public AchievementModel(DatabaseConnection dbConnection) {
         this.dbConnection = dbConnection;
     }
@@ -27,6 +28,7 @@ public class AchievementModel {
      * Mengambil seluruh data leaderboard dari tabel tachievement,
      * diurutkan berdasarkan nilai achievement tertinggi.
      */
+    @Override
     public List<AchievementRecord> getAllLeaderboard() throws SQLException {
         String sql = "SELECT username, destroyer, fire, achievement "
                    + "FROM tachievement ORDER BY achievement DESC";
@@ -56,6 +58,7 @@ public class AchievementModel {
     /**
      * Memeriksa apakah username sudah terdaftar di tabel tachievement.
      */
+    @Override
     public boolean isUsernameExists(String username) throws SQLException {
         String sql = "SELECT 1 FROM tachievement WHERE username = ? LIMIT 1";
 
@@ -76,6 +79,7 @@ public class AchievementModel {
      * Membuat record pemain baru dengan nilai awal 0 untuk seluruh statistik.
      * Method ini hanya dipanggil oleh Presenter ketika tombol Play diklik.
      */
+    @Override
     public void createPlayer(String username) throws SQLException {
         String sql = "INSERT INTO tachievement (username, destroyer, fire, achievement) "
                    + "VALUES (?, 0, 0, 0)";
@@ -94,8 +98,15 @@ public class AchievementModel {
     /**
      * Mengakumulasikan hasil sesi ke record pemain yang sudah ada
      * (menjumlahkan nilai lama dengan nilai baru, bukan menimpa).
-     * Disediakan pada Tahap 1 sebagai fondasi untuk Tahap Gameplay berikutnya.
+     * Dipanggil dari worker penyimpanan setelah simulasi berhenti, bukan dari EDT.
+     *
+     * @param username pemain yang menjalankan sesi
+     * @param sessionDestroyer jumlah Destroyer yang dikalahkan pada sesi ini
+     * @param sessionFire jumlah titik api yang dipadamkan pada sesi ini
+     * @param sessionAchievement poin yang diperoleh dalam sesi ini
+     * @throws SQLException jika query gagal atau jumlah baris yang diperbarui bukan satu
      */
+    @Override
     public void accumulateResult(String username, int sessionDestroyer, int sessionFire, int sessionAchievement)
             throws SQLException {
         String sql = "UPDATE tachievement "
@@ -109,7 +120,15 @@ public class AchievementModel {
             stmt.setInt(2, sessionFire);
             stmt.setInt(3, sessionAchievement);
             stmt.setString(4, username);
-            stmt.executeUpdate();
+            // Nama pemain seharusnya menunjuk satu baris; hasil lain dilaporkan ke Presenter.
+            int updatedRows = stmt.executeUpdate();
+            if (updatedRows == 0) {
+                throw new SQLException("Username tidak ditemukan atau tidak ada baris yang diperbarui: " + username);
+            }
+            if (updatedRows != 1) {
+                throw new SQLException("Penyimpanan hasil sesi seharusnya memperbarui tepat satu baris, tetapi mendapat "
+                        + updatedRows + " untuk username: " + username);
+            }
         } catch (SQLException e) {
             LOGGER.log(Level.SEVERE, "Gagal mengakumulasi hasil sesi untuk username: " + username, e);
             throw e;

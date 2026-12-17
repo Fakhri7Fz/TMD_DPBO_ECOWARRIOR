@@ -1,0 +1,3446 @@
+{
+ "forest_tree_large": {
+  "theme": "forest",
+  "file": "themes/forest/props/forest_tree_large.png",
+  "size": [
+   64,
+   64
+  ],
+  "role": "big",
+  "anchor": [
+   32,
+   32
+  ],
+  "bbox": [
+   2,
+   7,
+   61,
+   57
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "forest_tree_large_b": {
+  "theme": "forest",
+  "file": "themes/forest/props/forest_tree_large_b.png",
+  "size": [
+   64,
+   64
+  ],
+  "role": "big",
+  "anchor": [
+   32,
+   32
+  ],
+  "bbox": [
+   4,
+   12,
+   59,
+   54
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "forest_tree_large_c": {
+  "theme": "forest",
+  "file": "themes/forest/props/forest_tree_large_c.png",
+  "size": [
+   64,
+   64
+  ],
+  "role": "big",
+  "anchor": [
+   32,
+   32
+  ],
+  "bbox": [
+   5,
+   3,
+   59,
+   56
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "forest_tree_medium": {
+  "theme": "forest",
+  "file": "themes/forest/props/forest_tree_medium.png",
+  "size": [
+   48,
+   48
+  ],
+  "role": "mid",
+  "anchor": [
+   24,
+   24
+  ],
+  "bbox": [
+   4,
+   6,
+   42,
+   40
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "forest_bush_a": {
+  "theme": "forest",
+  "file": "themes/forest/props/forest_bush_a.png",
+  "size": [
+   32,
+   32
+  ],
+  "role": "small",
+  "anchor": [
+   16,
+   16
+  ],
+  "bbox": [
+   3,
+   4,
+   30,
+   27
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "forest_bush_b": {
+  "theme": "forest",
+  "file": "themes/forest/props/forest_bush_b.png",
+  "size": [
+   32,
+   32
+  ],
+  "role": "small",
+  "anchor": [
+   16,
+   16
+  ],
+  "bbox": [
+   3,
+   6,
+   30,
+   27
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "forest_fern_a": {
+  "theme": "forest",
+  "file": "themes/forest/props/forest_fern_a.png",
+  "size": [
+   32,
+   32
+  ],
+  "role": "small",
+  "anchor": [
+   16,
+   16
+  ],
+  "bbox": [
+   4,
+   6,
+   29,
+   31
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "forest_fern_b": {
+  "theme": "forest",
+  "file": "themes/forest/props/forest_fern_b.png",
+  "size": [
+   32,
+   32
+  ],
+  "role": "small",
+  "anchor": [
+   16,
+   16
+  ],
+  "bbox": [
+   3,
+   8,
+   29,
+   29
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "forest_rock_mossy_a": {
+  "theme": "forest",
+  "file": "themes/forest/props/forest_rock_mossy_a.png",
+  "size": [
+   32,
+   32
+  ],
+  "role": "small",
+  "anchor": [
+   16,
+   16
+  ],
+  "bbox": [
+   5,
+   8,
+   27,
+   26
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "forest_rock_mossy_b": {
+  "theme": "forest",
+  "file": "themes/forest/props/forest_rock_mossy_b.png",
+  "size": [
+   32,
+   32
+  ],
+  "role": "small",
+  "anchor": [
+   16,
+   16
+  ],
+  "bbox": [
+   8,
+   10,
+   24,
+   24
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "forest_mushrooms": {
+  "theme": "forest",
+  "file": "themes/forest/props/forest_mushrooms.png",
+  "size": [
+   32,
+   32
+  ],
+  "role": "small",
+  "anchor": [
+   16,
+   16
+  ],
+  "bbox": [
+   5,
+   6,
+   28,
+   27
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "forest_log_a": {
+  "theme": "forest",
+  "file": "themes/forest/props/forest_log_a.png",
+  "size": [
+   64,
+   32
+  ],
+  "role": "mid",
+  "anchor": [
+   32,
+   16
+  ],
+  "bbox": [
+   1,
+   8,
+   60,
+   25
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "forest_log_b": {
+  "theme": "forest",
+  "file": "themes/forest/props/forest_log_b.png",
+  "size": [
+   48,
+   48
+  ],
+  "role": "mid",
+  "anchor": [
+   24,
+   24
+  ],
+  "bbox": [
+   3,
+   4,
+   45,
+   45
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "tropical_palm_coconut": {
+  "theme": "tropical",
+  "file": "themes/tropical/props/tropical_palm_coconut.png",
+  "size": [
+   64,
+   64
+  ],
+  "role": "big",
+  "anchor": [
+   32,
+   32
+  ],
+  "bbox": [
+   9,
+   9,
+   54,
+   62
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "tropical_palm_coconut_b": {
+  "theme": "tropical",
+  "file": "themes/tropical/props/tropical_palm_coconut_b.png",
+  "size": [
+   64,
+   64
+  ],
+  "role": "big",
+  "anchor": [
+   32,
+   32
+  ],
+  "bbox": [
+   5,
+   11,
+   54,
+   62
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "tropical_palm_coconut_young": {
+  "theme": "tropical",
+  "file": "themes/tropical/props/tropical_palm_coconut_young.png",
+  "size": [
+   48,
+   48
+  ],
+  "role": "mid",
+  "anchor": [
+   24,
+   24
+  ],
+  "bbox": [
+   2,
+   9,
+   37,
+   44
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "tropical_bush_a": {
+  "theme": "tropical",
+  "file": "themes/tropical/props/tropical_bush_a.png",
+  "size": [
+   32,
+   32
+  ],
+  "role": "small",
+  "anchor": [
+   16,
+   16
+  ],
+  "bbox": [
+   3,
+   4,
+   30,
+   28
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "tropical_bush_b": {
+  "theme": "tropical",
+  "file": "themes/tropical/props/tropical_bush_b.png",
+  "size": [
+   32,
+   32
+  ],
+  "role": "small",
+  "anchor": [
+   16,
+   16
+  ],
+  "bbox": [
+   2,
+   5,
+   27,
+   28
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "tropical_beach_rock_a": {
+  "theme": "tropical",
+  "file": "themes/tropical/props/tropical_beach_rock_a.png",
+  "size": [
+   32,
+   32
+  ],
+  "role": "small",
+  "anchor": [
+   16,
+   16
+  ],
+  "bbox": [
+   4,
+   9,
+   28,
+   26
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "tropical_beach_rock_b": {
+  "theme": "tropical",
+  "file": "themes/tropical/props/tropical_beach_rock_b.png",
+  "size": [
+   32,
+   32
+  ],
+  "role": "small",
+  "anchor": [
+   16,
+   16
+  ],
+  "bbox": [
+   7,
+   10,
+   25,
+   24
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "tropical_driftwood_a": {
+  "theme": "tropical",
+  "file": "themes/tropical/props/tropical_driftwood_a.png",
+  "size": [
+   64,
+   32
+  ],
+  "role": "mid",
+  "anchor": [
+   32,
+   16
+  ],
+  "bbox": [
+   1,
+   2,
+   58,
+   27
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "tropical_driftwood_b": {
+  "theme": "tropical",
+  "file": "themes/tropical/props/tropical_driftwood_b.png",
+  "size": [
+   64,
+   32
+  ],
+  "role": "mid",
+  "anchor": [
+   32,
+   16
+  ],
+  "bbox": [
+   2,
+   8,
+   57,
+   25
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "tropical_shell": {
+  "theme": "tropical",
+  "file": "themes/tropical/props/tropical_shell.png",
+  "size": [
+   32,
+   32
+  ],
+  "role": "small",
+  "anchor": [
+   16,
+   16
+  ],
+  "bbox": [
+   7,
+   9,
+   29,
+   24
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "tropical_starfish": {
+  "theme": "tropical",
+  "file": "themes/tropical/props/tropical_starfish.png",
+  "size": [
+   32,
+   32
+  ],
+  "role": "small",
+  "anchor": [
+   16,
+   16
+  ],
+  "bbox": [
+   5,
+   5,
+   27,
+   26
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "tropical_agave": {
+  "theme": "tropical",
+  "file": "themes/tropical/props/tropical_agave.png",
+  "size": [
+   32,
+   32
+  ],
+  "role": "small",
+  "anchor": [
+   16,
+   16
+  ],
+  "bbox": [
+   4,
+   4,
+   30,
+   29
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "tropical_creeper": {
+  "theme": "tropical",
+  "file": "themes/tropical/props/tropical_creeper.png",
+  "size": [
+   32,
+   32
+  ],
+  "role": "small",
+  "anchor": [
+   16,
+   16
+  ],
+  "bbox": [
+   2,
+   4,
+   29,
+   28
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "mining_palm_oil": {
+  "theme": "mining",
+  "file": "themes/mining/props/mining_palm_oil.png",
+  "size": [
+   64,
+   64
+  ],
+  "role": "big",
+  "anchor": [
+   32,
+   32
+  ],
+  "bbox": [
+   5,
+   5,
+   61,
+   60
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "mining_palm_oil_b": {
+  "theme": "mining",
+  "file": "themes/mining/props/mining_palm_oil_b.png",
+  "size": [
+   64,
+   64
+  ],
+  "role": "big",
+  "anchor": [
+   32,
+   32
+  ],
+  "bbox": [
+   5,
+   6,
+   59,
+   62
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "mining_palm_oil_young": {
+  "theme": "mining",
+  "file": "themes/mining/props/mining_palm_oil_young.png",
+  "size": [
+   48,
+   48
+  ],
+  "role": "mid",
+  "anchor": [
+   24,
+   24
+  ],
+  "bbox": [
+   4,
+   7,
+   43,
+   43
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "mining_stump_a": {
+  "theme": "mining",
+  "file": "themes/mining/props/mining_stump_a.png",
+  "size": [
+   32,
+   32
+  ],
+  "role": "small",
+  "anchor": [
+   16,
+   16
+  ],
+  "bbox": [
+   1,
+   4,
+   31,
+   31
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "mining_stump_b": {
+  "theme": "mining",
+  "file": "themes/mining/props/mining_stump_b.png",
+  "size": [
+   32,
+   32
+  ],
+  "role": "small",
+  "anchor": [
+   16,
+   16
+  ],
+  "bbox": [
+   4,
+   5,
+   29,
+   29
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "mining_rock_a": {
+  "theme": "mining",
+  "file": "themes/mining/props/mining_rock_a.png",
+  "size": [
+   32,
+   32
+  ],
+  "role": "small",
+  "anchor": [
+   16,
+   16
+  ],
+  "bbox": [
+   4,
+   8,
+   28,
+   26
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "mining_rock_b": {
+  "theme": "mining",
+  "file": "themes/mining/props/mining_rock_b.png",
+  "size": [
+   32,
+   32
+  ],
+  "role": "small",
+  "anchor": [
+   16,
+   16
+  ],
+  "bbox": [
+   7,
+   10,
+   25,
+   24
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "mining_ore_gold": {
+  "theme": "mining",
+  "file": "themes/mining/props/mining_ore_gold.png",
+  "size": [
+   32,
+   32
+  ],
+  "role": "small",
+  "anchor": [
+   16,
+   16
+  ],
+  "bbox": [
+   5,
+   8,
+   27,
+   26
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "mining_ore_coal": {
+  "theme": "mining",
+  "file": "themes/mining/props/mining_ore_coal.png",
+  "size": [
+   32,
+   32
+  ],
+  "role": "small",
+  "anchor": [
+   16,
+   16
+  ],
+  "bbox": [
+   6,
+   9,
+   27,
+   26
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "mining_dry_bush_a": {
+  "theme": "mining",
+  "file": "themes/mining/props/mining_dry_bush_a.png",
+  "size": [
+   32,
+   32
+  ],
+  "role": "small",
+  "anchor": [
+   16,
+   16
+  ],
+  "bbox": [
+   2,
+   6,
+   26,
+   31
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "mining_dry_bush_b": {
+  "theme": "mining",
+  "file": "themes/mining/props/mining_dry_bush_b.png",
+  "size": [
+   32,
+   32
+  ],
+  "role": "small",
+  "anchor": [
+   16,
+   16
+  ],
+  "bbox": [
+   5,
+   5,
+   28,
+   28
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "mining_cut_logs": {
+  "theme": "mining",
+  "file": "themes/mining/props/mining_cut_logs.png",
+  "size": [
+   48,
+   32
+  ],
+  "role": "mid",
+  "anchor": [
+   24,
+   16
+  ],
+  "bbox": [
+   3,
+   4,
+   46,
+   29
+  ],
+  "category": "prop",
+  "use": "Prop dekoratif (Batch 0), tanpa collision",
+  "new": false,
+  "transparent": true
+ },
+ "forest_ground_main": {
+  "theme": "forest",
+  "file": "themes/forest/ground/forest_ground_main.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground",
+  "use": "GREEN_TERRAIN utama",
+  "new": false,
+  "transparent": false
+ },
+ "forest_bunker_pad": {
+  "theme": "forest",
+  "file": "themes/forest/pads/forest_bunker_pad.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "pad",
+  "use": "Tile tengah pad",
+  "new": false,
+  "transparent": false
+ },
+ "forest_bunker_pad_set": {
+  "theme": "forest",
+  "file": "themes/forest/pads/forest_bunker_pad_set.png",
+  "size": [
+   96,
+   96
+  ],
+  "category": "pad",
+  "use": "Set 9-slice 3x3",
+  "new": false,
+  "tile_size": 32,
+  "transparent": true
+ },
+ "forest_bunker_pad_4x4": {
+  "theme": "forest",
+  "file": "themes/forest/pads/forest_bunker_pad_4x4.png",
+  "size": [
+   128,
+   128
+  ],
+  "category": "pad",
+  "use": "Pad siap pakai 4x4",
+  "new": false,
+  "transparent": true
+ },
+ "tropical_ground_main": {
+  "theme": "tropical",
+  "file": "themes/tropical/ground/tropical_ground_main.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground",
+  "use": "GREEN_TERRAIN utama",
+  "new": false,
+  "transparent": false
+ },
+ "tropical_bunker_pad": {
+  "theme": "tropical",
+  "file": "themes/tropical/pads/tropical_bunker_pad.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "pad",
+  "use": "Tile tengah pad",
+  "new": false,
+  "transparent": false
+ },
+ "tropical_bunker_pad_set": {
+  "theme": "tropical",
+  "file": "themes/tropical/pads/tropical_bunker_pad_set.png",
+  "size": [
+   96,
+   96
+  ],
+  "category": "pad",
+  "use": "Set 9-slice 3x3",
+  "new": false,
+  "tile_size": 32,
+  "transparent": true
+ },
+ "tropical_bunker_pad_4x4": {
+  "theme": "tropical",
+  "file": "themes/tropical/pads/tropical_bunker_pad_4x4.png",
+  "size": [
+   128,
+   128
+  ],
+  "category": "pad",
+  "use": "Pad siap pakai 4x4",
+  "new": false,
+  "transparent": true
+ },
+ "mining_ground_main": {
+  "theme": "mining",
+  "file": "themes/mining/ground/mining_ground_main.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground",
+  "use": "GREEN_TERRAIN utama",
+  "new": false,
+  "transparent": false
+ },
+ "mining_bunker_pad": {
+  "theme": "mining",
+  "file": "themes/mining/pads/mining_bunker_pad.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "pad",
+  "use": "Tile tengah pad",
+  "new": false,
+  "transparent": false
+ },
+ "mining_bunker_pad_set": {
+  "theme": "mining",
+  "file": "themes/mining/pads/mining_bunker_pad_set.png",
+  "size": [
+   96,
+   96
+  ],
+  "category": "pad",
+  "use": "Set 9-slice 3x3",
+  "new": false,
+  "tile_size": 32,
+  "transparent": true
+ },
+ "mining_bunker_pad_4x4": {
+  "theme": "mining",
+  "file": "themes/mining/pads/mining_bunker_pad_4x4.png",
+  "size": [
+   128,
+   128
+  ],
+  "category": "pad",
+  "use": "Pad siap pakai 4x4",
+  "new": false,
+  "transparent": true
+ },
+ "core_destroyer": {
+  "theme": "shared",
+  "file": "characters/destroyer.png",
+  "size": [
+   96,
+   128
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_eco_warrior": {
+  "theme": "shared",
+  "file": "characters/eco_warrior.png",
+  "size": [
+   96,
+   128
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_destroyer_down_0": {
+  "theme": "shared",
+  "file": "characters/frames/destroyer_down_0.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_destroyer_down_1": {
+  "theme": "shared",
+  "file": "characters/frames/destroyer_down_1.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_destroyer_down_2": {
+  "theme": "shared",
+  "file": "characters/frames/destroyer_down_2.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_destroyer_left_0": {
+  "theme": "shared",
+  "file": "characters/frames/destroyer_left_0.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_destroyer_left_1": {
+  "theme": "shared",
+  "file": "characters/frames/destroyer_left_1.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_destroyer_left_2": {
+  "theme": "shared",
+  "file": "characters/frames/destroyer_left_2.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_destroyer_right_0": {
+  "theme": "shared",
+  "file": "characters/frames/destroyer_right_0.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_destroyer_right_1": {
+  "theme": "shared",
+  "file": "characters/frames/destroyer_right_1.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_destroyer_right_2": {
+  "theme": "shared",
+  "file": "characters/frames/destroyer_right_2.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_destroyer_up_0": {
+  "theme": "shared",
+  "file": "characters/frames/destroyer_up_0.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_destroyer_up_1": {
+  "theme": "shared",
+  "file": "characters/frames/destroyer_up_1.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_destroyer_up_2": {
+  "theme": "shared",
+  "file": "characters/frames/destroyer_up_2.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_eco_warrior_down_0": {
+  "theme": "shared",
+  "file": "characters/frames/eco_warrior_down_0.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_eco_warrior_down_1": {
+  "theme": "shared",
+  "file": "characters/frames/eco_warrior_down_1.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_eco_warrior_down_2": {
+  "theme": "shared",
+  "file": "characters/frames/eco_warrior_down_2.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_eco_warrior_left_0": {
+  "theme": "shared",
+  "file": "characters/frames/eco_warrior_left_0.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_eco_warrior_left_1": {
+  "theme": "shared",
+  "file": "characters/frames/eco_warrior_left_1.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_eco_warrior_left_2": {
+  "theme": "shared",
+  "file": "characters/frames/eco_warrior_left_2.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_eco_warrior_right_0": {
+  "theme": "shared",
+  "file": "characters/frames/eco_warrior_right_0.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_eco_warrior_right_1": {
+  "theme": "shared",
+  "file": "characters/frames/eco_warrior_right_1.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_eco_warrior_right_2": {
+  "theme": "shared",
+  "file": "characters/frames/eco_warrior_right_2.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_eco_warrior_up_0": {
+  "theme": "shared",
+  "file": "characters/frames/eco_warrior_up_0.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_eco_warrior_up_1": {
+  "theme": "shared",
+  "file": "characters/frames/eco_warrior_up_1.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_eco_warrior_up_2": {
+  "theme": "shared",
+  "file": "characters/frames/eco_warrior_up_2.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "characters",
+  "use": "Sprite unit",
+  "new": false,
+  "transparent": true
+ },
+ "core_destroyer_bunker": {
+  "theme": "shared",
+  "file": "buildings/destroyer_bunker.png",
+  "size": [
+   64,
+   64
+  ],
+  "category": "buildings",
+  "use": "Bunker 2x2 sel",
+  "new": false,
+  "transparent": true
+ },
+ "core_eco_bunker": {
+  "theme": "shared",
+  "file": "buildings/eco_bunker.png",
+  "size": [
+   64,
+   64
+  ],
+  "category": "buildings",
+  "use": "Bunker 2x2 sel",
+  "new": false,
+  "transparent": true
+ },
+ "core_fire": {
+  "theme": "shared",
+  "file": "effects/fire.png",
+  "size": [
+   128,
+   32
+  ],
+  "category": "effects",
+  "use": "Overlay BURNING, 4 frame",
+  "new": false,
+  "transparent": true
+ },
+ "core_dirt": {
+  "theme": "shared",
+  "file": "environment/dirt.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "environment",
+  "use": "Terrain lama",
+  "new": false,
+  "transparent": false
+ },
+ "core_grass": {
+  "theme": "shared",
+  "file": "environment/grass.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "environment",
+  "use": "Terrain lama",
+  "new": false,
+  "transparent": false
+ },
+ "core_grass_patch": {
+  "theme": "shared",
+  "file": "environment/grass_patch.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "environment",
+  "use": "GRASS lama (netral, tanpa tema)",
+  "new": false,
+  "transparent": false
+ },
+ "core_green_terrain": {
+  "theme": "shared",
+  "file": "environment/green_terrain.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "environment",
+  "use": "Ground lama (netral)",
+  "new": false,
+  "transparent": false
+ },
+ "core_regrowing_terrain": {
+  "theme": "shared",
+  "file": "environment/regrowing_terrain.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "environment",
+  "use": "REGROWING (varian a)",
+  "new": false,
+  "transparent": false
+ },
+ "core_scorched_terrain": {
+  "theme": "shared",
+  "file": "environment/scorched_terrain.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "environment",
+  "use": "SCORCHED (varian a)",
+  "new": false,
+  "transparent": false
+ },
+ "core_terrain_variants_sheet": {
+  "theme": "shared",
+  "file": "environment/terrain_variants_sheet.png",
+  "size": [
+   128,
+   32
+  ],
+  "category": "environment",
+  "use": "Sheet lama: green, patch, scorched, regrowing",
+  "new": false,
+  "transparent": false
+ },
+ "core_main_menu_bg": {
+  "theme": "shared",
+  "file": "backgrounds/main_menu_bg.png",
+  "size": [
+   960,
+   720
+  ],
+  "category": "backgrounds",
+  "use": "Background menu",
+  "new": false,
+  "transparent": false
+ },
+ "forest_dirt": {
+  "theme": "forest",
+  "file": "themes/forest/ground/forest_dirt.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground_material",
+  "use": "Tile medium penuh (opaque, seamless). Untuk transisi pakai set _edges/_inner.",
+  "new": true,
+  "transparent": false
+ },
+ "forest_moss": {
+  "theme": "forest",
+  "file": "themes/forest/ground/forest_moss.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground_material",
+  "use": "Tile medium penuh (opaque, seamless). Untuk transisi pakai set _edges/_inner.",
+  "new": true,
+  "transparent": false
+ },
+ "tropical_wetsand": {
+  "theme": "tropical",
+  "file": "themes/tropical/ground/tropical_wetsand.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground_material",
+  "use": "Tile medium penuh (opaque, seamless). Untuk transisi pakai set _edges/_inner.",
+  "new": true,
+  "transparent": false
+ },
+ "tropical_grass": {
+  "theme": "tropical",
+  "file": "themes/tropical/ground/tropical_grass.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground_material",
+  "use": "Tile medium penuh (opaque, seamless). Untuk transisi pakai set _edges/_inner.",
+  "new": true,
+  "transparent": false
+ },
+ "tropical_water": {
+  "theme": "tropical",
+  "file": "themes/tropical/ground/tropical_water.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground_material",
+  "use": "Tile medium penuh (opaque, seamless). Untuk transisi pakai set _edges/_inner.",
+  "new": true,
+  "transparent": false
+ },
+ "mining_laterite": {
+  "theme": "mining",
+  "file": "themes/mining/ground/mining_laterite.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground_material",
+  "use": "Tile medium penuh (opaque, seamless). Untuk transisi pakai set _edges/_inner.",
+  "new": true,
+  "transparent": false
+ },
+ "mining_plantation_soil": {
+  "theme": "mining",
+  "file": "themes/mining/ground/mining_plantation_soil.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground_material",
+  "use": "Tile medium penuh (opaque, seamless). Untuk transisi pakai set _edges/_inner.",
+  "new": true,
+  "transparent": false
+ },
+ "mining_gravel": {
+  "theme": "mining",
+  "file": "themes/mining/ground/mining_gravel.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground_material",
+  "use": "Tile medium penuh (opaque, seamless). Untuk transisi pakai set _edges/_inner.",
+  "new": true,
+  "transparent": false
+ },
+ "mining_road": {
+  "theme": "mining",
+  "file": "themes/mining/ground/mining_road.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground_material",
+  "use": "Tile medium penuh (opaque, seamless). Untuk transisi pakai set _edges/_inner.",
+  "new": true,
+  "transparent": false
+ },
+ "mining_pit": {
+  "theme": "mining",
+  "file": "themes/mining/ground/mining_pit.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground_material",
+  "use": "Tile medium penuh (opaque, seamless). Untuk transisi pakai set _edges/_inner.",
+  "new": true,
+  "transparent": false
+ },
+ "forest_clearing_edges": {
+  "theme": "forest",
+  "file": "themes/forest/ground/forest_clearing_edges.png",
+  "size": [
+   128,
+   128
+  ],
+  "category": "terrain_autotile",
+  "use": "Clearing/tanah lapang di atas forest ground",
+  "new": true,
+  "note": "Sheet 4x4. index = N(1)+E(2)+S(4)+W(8) untuk tetangga bermaterial sama; col=index%4,row=index//4.",
+  "tile_size": 32,
+  "transparent": true
+ },
+ "forest_clearing_inner": {
+  "theme": "forest",
+  "file": "themes/forest/ground/forest_clearing_inner.png",
+  "size": [
+   128,
+   32
+  ],
+  "category": "terrain_autotile",
+  "use": "Clearing/tanah lapang di atas forest ground",
+  "new": true,
+  "note": "Sheet 4x1: notch NE,SE,SW,NW. Pakai saat index=15 tetapi tetangga diagonal itu kosong.",
+  "tile_size": 32,
+  "transparent": true
+ },
+ "forest_mosscarpet_edges": {
+  "theme": "forest",
+  "file": "themes/forest/ground/forest_mosscarpet_edges.png",
+  "size": [
+   128,
+   128
+  ],
+  "category": "terrain_autotile",
+  "use": "Hamparan lumut",
+  "new": true,
+  "note": "Sheet 4x4. index = N(1)+E(2)+S(4)+W(8) untuk tetangga bermaterial sama; col=index%4,row=index//4.",
+  "tile_size": 32,
+  "transparent": true
+ },
+ "forest_mosscarpet_inner": {
+  "theme": "forest",
+  "file": "themes/forest/ground/forest_mosscarpet_inner.png",
+  "size": [
+   128,
+   32
+  ],
+  "category": "terrain_autotile",
+  "use": "Hamparan lumut",
+  "new": true,
+  "note": "Sheet 4x1: notch NE,SE,SW,NW. Pakai saat index=15 tetapi tetangga diagonal itu kosong.",
+  "tile_size": 32,
+  "transparent": true
+ },
+ "tropical_wetsand_edges": {
+  "theme": "tropical",
+  "file": "themes/tropical/ground/tropical_wetsand_edges.png",
+  "size": [
+   128,
+   128
+  ],
+  "category": "terrain_autotile",
+  "use": "Pasir basah; lapisan di bawah air",
+  "new": true,
+  "note": "Sheet 4x4. index = N(1)+E(2)+S(4)+W(8) untuk tetangga bermaterial sama; col=index%4,row=index//4.",
+  "tile_size": 32,
+  "transparent": true
+ },
+ "tropical_wetsand_inner": {
+  "theme": "tropical",
+  "file": "themes/tropical/ground/tropical_wetsand_inner.png",
+  "size": [
+   128,
+   32
+  ],
+  "category": "terrain_autotile",
+  "use": "Pasir basah; lapisan di bawah air",
+  "new": true,
+  "note": "Sheet 4x1: notch NE,SE,SW,NW. Pakai saat index=15 tetapi tetangga diagonal itu kosong.",
+  "tile_size": 32,
+  "transparent": true
+ },
+ "tropical_grass_edges": {
+  "theme": "tropical",
+  "file": "themes/tropical/ground/tropical_grass_edges.png",
+  "size": [
+   128,
+   128
+  ],
+  "category": "terrain_autotile",
+  "use": "Transisi pasir-rumput",
+  "new": true,
+  "note": "Sheet 4x4. index = N(1)+E(2)+S(4)+W(8) untuk tetangga bermaterial sama; col=index%4,row=index//4.",
+  "tile_size": 32,
+  "transparent": true
+ },
+ "tropical_grass_inner": {
+  "theme": "tropical",
+  "file": "themes/tropical/ground/tropical_grass_inner.png",
+  "size": [
+   128,
+   32
+  ],
+  "category": "terrain_autotile",
+  "use": "Transisi pasir-rumput",
+  "new": true,
+  "note": "Sheet 4x1: notch NE,SE,SW,NW. Pakai saat index=15 tetapi tetangga diagonal itu kosong.",
+  "tile_size": 32,
+  "transparent": true
+ },
+ "tropical_water_edges": {
+  "theme": "tropical",
+  "file": "themes/tropical/ground/tropical_water_edges.png",
+  "size": [
+   128,
+   128
+  ],
+  "category": "terrain_autotile",
+  "use": "Air dangkal + garis pantai berbusa (visual saja)",
+  "new": true,
+  "note": "Sheet 4x4. index = N(1)+E(2)+S(4)+W(8) untuk tetangga bermaterial sama; col=index%4,row=index//4.",
+  "tile_size": 32,
+  "transparent": true
+ },
+ "tropical_water_inner": {
+  "theme": "tropical",
+  "file": "themes/tropical/ground/tropical_water_inner.png",
+  "size": [
+   128,
+   32
+  ],
+  "category": "terrain_autotile",
+  "use": "Air dangkal + garis pantai berbusa (visual saja)",
+  "new": true,
+  "note": "Sheet 4x1: notch NE,SE,SW,NW. Pakai saat index=15 tetapi tetangga diagonal itu kosong.",
+  "tile_size": 32,
+  "transparent": true
+ },
+ "mining_laterite_edges": {
+  "theme": "mining",
+  "file": "themes/mining/ground/mining_laterite_edges.png",
+  "size": [
+   128,
+   128
+  ],
+  "category": "terrain_autotile",
+  "use": "Bidang laterit",
+  "new": true,
+  "note": "Sheet 4x4. index = N(1)+E(2)+S(4)+W(8) untuk tetangga bermaterial sama; col=index%4,row=index//4.",
+  "tile_size": 32,
+  "transparent": true
+ },
+ "mining_laterite_inner": {
+  "theme": "mining",
+  "file": "themes/mining/ground/mining_laterite_inner.png",
+  "size": [
+   128,
+   32
+  ],
+  "category": "terrain_autotile",
+  "use": "Bidang laterit",
+  "new": true,
+  "note": "Sheet 4x1: notch NE,SE,SW,NW. Pakai saat index=15 tetapi tetangga diagonal itu kosong.",
+  "tile_size": 32,
+  "transparent": true
+ },
+ "mining_plantation_soil_edges": {
+  "theme": "mining",
+  "file": "themes/mining/ground/mining_plantation_soil_edges.png",
+  "size": [
+   128,
+   128
+  ],
+  "category": "terrain_autotile",
+  "use": "Tanah perkebunan sawit",
+  "new": true,
+  "note": "Sheet 4x4. index = N(1)+E(2)+S(4)+W(8) untuk tetangga bermaterial sama; col=index%4,row=index//4.",
+  "tile_size": 32,
+  "transparent": true
+ },
+ "mining_plantation_soil_inner": {
+  "theme": "mining",
+  "file": "themes/mining/ground/mining_plantation_soil_inner.png",
+  "size": [
+   128,
+   32
+  ],
+  "category": "terrain_autotile",
+  "use": "Tanah perkebunan sawit",
+  "new": true,
+  "note": "Sheet 4x1: notch NE,SE,SW,NW. Pakai saat index=15 tetapi tetangga diagonal itu kosong.",
+  "tile_size": 32,
+  "transparent": true
+ },
+ "mining_gravel_edges": {
+  "theme": "mining",
+  "file": "themes/mining/ground/mining_gravel_edges.png",
+  "size": [
+   128,
+   128
+  ],
+  "category": "terrain_autotile",
+  "use": "Area kerikil tambang",
+  "new": true,
+  "note": "Sheet 4x4. index = N(1)+E(2)+S(4)+W(8) untuk tetangga bermaterial sama; col=index%4,row=index//4.",
+  "tile_size": 32,
+  "transparent": true
+ },
+ "mining_gravel_inner": {
+  "theme": "mining",
+  "file": "themes/mining/ground/mining_gravel_inner.png",
+  "size": [
+   128,
+   32
+  ],
+  "category": "terrain_autotile",
+  "use": "Area kerikil tambang",
+  "new": true,
+  "note": "Sheet 4x1: notch NE,SE,SW,NW. Pakai saat index=15 tetapi tetangga diagonal itu kosong.",
+  "tile_size": 32,
+  "transparent": true
+ },
+ "mining_road_edges": {
+  "theme": "mining",
+  "file": "themes/mining/ground/mining_road_edges.png",
+  "size": [
+   128,
+   128
+  ],
+  "category": "terrain_autotile",
+  "use": "Dirt road (hubungkan sel jalan dengan mask)",
+  "new": true,
+  "note": "Sheet 4x4. index = N(1)+E(2)+S(4)+W(8) untuk tetangga bermaterial sama; col=index%4,row=index//4.",
+  "tile_size": 32,
+  "transparent": true
+ },
+ "mining_road_inner": {
+  "theme": "mining",
+  "file": "themes/mining/ground/mining_road_inner.png",
+  "size": [
+   128,
+   32
+  ],
+  "category": "terrain_autotile",
+  "use": "Dirt road (hubungkan sel jalan dengan mask)",
+  "new": true,
+  "note": "Sheet 4x1: notch NE,SE,SW,NW. Pakai saat index=15 tetapi tetangga diagonal itu kosong.",
+  "tile_size": 32,
+  "transparent": true
+ },
+ "mining_pit_edges": {
+  "theme": "mining",
+  "file": "themes/mining/ground/mining_pit_edges.png",
+  "size": [
+   128,
+   128
+  ],
+  "category": "terrain_autotile",
+  "use": "Bekas galian (bibir terang, dasar gelap)",
+  "new": true,
+  "note": "Sheet 4x4. index = N(1)+E(2)+S(4)+W(8) untuk tetangga bermaterial sama; col=index%4,row=index//4.",
+  "tile_size": 32,
+  "transparent": true
+ },
+ "mining_pit_inner": {
+  "theme": "mining",
+  "file": "themes/mining/ground/mining_pit_inner.png",
+  "size": [
+   128,
+   32
+  ],
+  "category": "terrain_autotile",
+  "use": "Bekas galian (bibir terang, dasar gelap)",
+  "new": true,
+  "note": "Sheet 4x1: notch NE,SE,SW,NW. Pakai saat index=15 tetapi tetangga diagonal itu kosong.",
+  "tile_size": 32,
+  "transparent": true
+ },
+ "forest_ground_b": {
+  "theme": "forest",
+  "file": "themes/forest/ground/forest_ground_b.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground_variant",
+  "use": "Selingi dengan ground_main (disarankan total 15-25% sel). Tepi 2px identik dengan main.",
+  "new": true,
+  "transparent": false
+ },
+ "forest_ground_c": {
+  "theme": "forest",
+  "file": "themes/forest/ground/forest_ground_c.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground_variant",
+  "use": "Selingi dengan ground_main (disarankan total 15-25% sel). Tepi 2px identik dengan main.",
+  "new": true,
+  "transparent": false
+ },
+ "forest_ground_d": {
+  "theme": "forest",
+  "file": "themes/forest/ground/forest_ground_d.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground_variant",
+  "use": "Selingi dengan ground_main (disarankan total 15-25% sel). Tepi 2px identik dengan main.",
+  "new": true,
+  "transparent": false
+ },
+ "forest_ground_e": {
+  "theme": "forest",
+  "file": "themes/forest/ground/forest_ground_e.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground_variant",
+  "use": "Selingi dengan ground_main (disarankan total 15-25% sel). Tepi 2px identik dengan main.",
+  "new": true,
+  "transparent": false
+ },
+ "forest_ground_f": {
+  "theme": "forest",
+  "file": "themes/forest/ground/forest_ground_f.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground_variant",
+  "use": "Selingi dengan ground_main (disarankan total 15-25% sel). Tepi 2px identik dengan main.",
+  "new": true,
+  "transparent": false
+ },
+ "tropical_ground_b": {
+  "theme": "tropical",
+  "file": "themes/tropical/ground/tropical_ground_b.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground_variant",
+  "use": "Selingi dengan ground_main (disarankan total 15-25% sel). Tepi 2px identik dengan main.",
+  "new": true,
+  "transparent": false
+ },
+ "tropical_ground_c": {
+  "theme": "tropical",
+  "file": "themes/tropical/ground/tropical_ground_c.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground_variant",
+  "use": "Selingi dengan ground_main (disarankan total 15-25% sel). Tepi 2px identik dengan main.",
+  "new": true,
+  "transparent": false
+ },
+ "tropical_ground_d": {
+  "theme": "tropical",
+  "file": "themes/tropical/ground/tropical_ground_d.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground_variant",
+  "use": "Selingi dengan ground_main (disarankan total 15-25% sel). Tepi 2px identik dengan main.",
+  "new": true,
+  "transparent": false
+ },
+ "tropical_ground_e": {
+  "theme": "tropical",
+  "file": "themes/tropical/ground/tropical_ground_e.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground_variant",
+  "use": "Selingi dengan ground_main (disarankan total 15-25% sel). Tepi 2px identik dengan main.",
+  "new": true,
+  "transparent": false
+ },
+ "tropical_ground_f": {
+  "theme": "tropical",
+  "file": "themes/tropical/ground/tropical_ground_f.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground_variant",
+  "use": "Selingi dengan ground_main (disarankan total 15-25% sel). Tepi 2px identik dengan main.",
+  "new": true,
+  "transparent": false
+ },
+ "mining_ground_b": {
+  "theme": "mining",
+  "file": "themes/mining/ground/mining_ground_b.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground_variant",
+  "use": "Selingi dengan ground_main (disarankan total 15-25% sel). Tepi 2px identik dengan main.",
+  "new": true,
+  "transparent": false
+ },
+ "mining_ground_c": {
+  "theme": "mining",
+  "file": "themes/mining/ground/mining_ground_c.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground_variant",
+  "use": "Selingi dengan ground_main (disarankan total 15-25% sel). Tepi 2px identik dengan main.",
+  "new": true,
+  "transparent": false
+ },
+ "mining_ground_d": {
+  "theme": "mining",
+  "file": "themes/mining/ground/mining_ground_d.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground_variant",
+  "use": "Selingi dengan ground_main (disarankan total 15-25% sel). Tepi 2px identik dengan main.",
+  "new": true,
+  "transparent": false
+ },
+ "mining_ground_e": {
+  "theme": "mining",
+  "file": "themes/mining/ground/mining_ground_e.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground_variant",
+  "use": "Selingi dengan ground_main (disarankan total 15-25% sel). Tepi 2px identik dengan main.",
+  "new": true,
+  "transparent": false
+ },
+ "mining_ground_f": {
+  "theme": "mining",
+  "file": "themes/mining/ground/mining_ground_f.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "ground_variant",
+  "use": "Selingi dengan ground_main (disarankan total 15-25% sel). Tepi 2px identik dengan main.",
+  "new": true,
+  "transparent": false
+ },
+ "forest_grass_patch_a": {
+  "theme": "forest",
+  "file": "themes/forest/burnable/forest_grass_patch_a.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "burnable_grass",
+  "use": "State GRASS (opaque). Untuk sel ground polos.",
+  "new": true,
+  "transparent": false
+ },
+ "forest_grass_overlay_a": {
+  "theme": "forest",
+  "file": "themes/forest/burnable/forest_grass_overlay_a.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "burnable_overlay",
+  "use": "State GRASS (transparan, DISARANKAN). Digambar di atas ground/terrain apa pun.",
+  "new": true,
+  "transparent": true
+ },
+ "forest_grass_patch_b": {
+  "theme": "forest",
+  "file": "themes/forest/burnable/forest_grass_patch_b.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "burnable_grass",
+  "use": "State GRASS (opaque). Untuk sel ground polos.",
+  "new": true,
+  "transparent": false
+ },
+ "forest_grass_overlay_b": {
+  "theme": "forest",
+  "file": "themes/forest/burnable/forest_grass_overlay_b.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "burnable_overlay",
+  "use": "State GRASS (transparan, DISARANKAN). Digambar di atas ground/terrain apa pun.",
+  "new": true,
+  "transparent": true
+ },
+ "forest_grass_patch_c": {
+  "theme": "forest",
+  "file": "themes/forest/burnable/forest_grass_patch_c.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "burnable_grass",
+  "use": "State GRASS (opaque). Untuk sel ground polos.",
+  "new": true,
+  "transparent": false
+ },
+ "forest_grass_overlay_c": {
+  "theme": "forest",
+  "file": "themes/forest/burnable/forest_grass_overlay_c.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "burnable_overlay",
+  "use": "State GRASS (transparan, DISARANKAN). Digambar di atas ground/terrain apa pun.",
+  "new": true,
+  "transparent": true
+ },
+ "tropical_grass_patch_a": {
+  "theme": "tropical",
+  "file": "themes/tropical/burnable/tropical_grass_patch_a.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "burnable_grass",
+  "use": "State GRASS (opaque). Untuk sel ground polos.",
+  "new": true,
+  "transparent": false
+ },
+ "tropical_grass_overlay_a": {
+  "theme": "tropical",
+  "file": "themes/tropical/burnable/tropical_grass_overlay_a.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "burnable_overlay",
+  "use": "State GRASS (transparan, DISARANKAN). Digambar di atas ground/terrain apa pun.",
+  "new": true,
+  "transparent": true
+ },
+ "tropical_grass_patch_b": {
+  "theme": "tropical",
+  "file": "themes/tropical/burnable/tropical_grass_patch_b.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "burnable_grass",
+  "use": "State GRASS (opaque). Untuk sel ground polos.",
+  "new": true,
+  "transparent": false
+ },
+ "tropical_grass_overlay_b": {
+  "theme": "tropical",
+  "file": "themes/tropical/burnable/tropical_grass_overlay_b.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "burnable_overlay",
+  "use": "State GRASS (transparan, DISARANKAN). Digambar di atas ground/terrain apa pun.",
+  "new": true,
+  "transparent": true
+ },
+ "tropical_grass_patch_c": {
+  "theme": "tropical",
+  "file": "themes/tropical/burnable/tropical_grass_patch_c.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "burnable_grass",
+  "use": "State GRASS (opaque). Untuk sel ground polos.",
+  "new": true,
+  "transparent": false
+ },
+ "tropical_grass_overlay_c": {
+  "theme": "tropical",
+  "file": "themes/tropical/burnable/tropical_grass_overlay_c.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "burnable_overlay",
+  "use": "State GRASS (transparan, DISARANKAN). Digambar di atas ground/terrain apa pun.",
+  "new": true,
+  "transparent": true
+ },
+ "mining_grass_patch_a": {
+  "theme": "mining",
+  "file": "themes/mining/burnable/mining_grass_patch_a.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "burnable_grass",
+  "use": "State GRASS (opaque). Untuk sel ground polos.",
+  "new": true,
+  "transparent": false
+ },
+ "mining_grass_overlay_a": {
+  "theme": "mining",
+  "file": "themes/mining/burnable/mining_grass_overlay_a.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "burnable_overlay",
+  "use": "State GRASS (transparan, DISARANKAN). Digambar di atas ground/terrain apa pun.",
+  "new": true,
+  "transparent": true
+ },
+ "mining_grass_patch_b": {
+  "theme": "mining",
+  "file": "themes/mining/burnable/mining_grass_patch_b.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "burnable_grass",
+  "use": "State GRASS (opaque). Untuk sel ground polos.",
+  "new": true,
+  "transparent": false
+ },
+ "mining_grass_overlay_b": {
+  "theme": "mining",
+  "file": "themes/mining/burnable/mining_grass_overlay_b.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "burnable_overlay",
+  "use": "State GRASS (transparan, DISARANKAN). Digambar di atas ground/terrain apa pun.",
+  "new": true,
+  "transparent": true
+ },
+ "mining_grass_patch_c": {
+  "theme": "mining",
+  "file": "themes/mining/burnable/mining_grass_patch_c.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "burnable_grass",
+  "use": "State GRASS (opaque). Untuk sel ground polos.",
+  "new": true,
+  "transparent": false
+ },
+ "mining_grass_overlay_c": {
+  "theme": "mining",
+  "file": "themes/mining/burnable/mining_grass_overlay_c.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "burnable_overlay",
+  "use": "State GRASS (transparan, DISARANKAN). Digambar di atas ground/terrain apa pun.",
+  "new": true,
+  "transparent": true
+ },
+ "scorched_b": {
+  "theme": "shared",
+  "file": "themes/shared/burn/scorched_b.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "burn_tile",
+  "use": "State SCORCHED (abu). Opaque, seamless dengan varian dasar di environment/.",
+  "new": true,
+  "transparent": false
+ },
+ "scorched_c": {
+  "theme": "shared",
+  "file": "themes/shared/burn/scorched_c.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "burn_tile",
+  "use": "State SCORCHED (arang gelap). Opaque, seamless dengan varian dasar di environment/.",
+  "new": true,
+  "transparent": false
+ },
+ "regrowing_b": {
+  "theme": "shared",
+  "file": "themes/shared/burn/regrowing_b.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "burn_tile",
+  "use": "State REGROWING (tunas awal). Opaque, seamless dengan varian dasar di environment/.",
+  "new": true,
+  "transparent": false
+ },
+ "regrowing_c": {
+  "theme": "shared",
+  "file": "themes/shared/burn/regrowing_c.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "burn_tile",
+  "use": "State REGROWING (tahap lanjut, lebih hijau). Opaque, seamless dengan varian dasar di environment/.",
+  "new": true,
+  "transparent": false
+ },
+ "scorched_edges": {
+  "theme": "shared",
+  "file": "themes/shared/burn/scorched_edges.png",
+  "size": [
+   128,
+   128
+  ],
+  "category": "burn_autotile",
+  "use": "Opsional: tepi SCORCHED halus di atas ground tema apa pun",
+  "new": true,
+  "note": "Sheet 4x4. index = N(1)+E(2)+S(4)+W(8) untuk tetangga bermaterial sama; col=index%4,row=index//4.",
+  "tile_size": 32,
+  "transparent": true
+ },
+ "scorched_inner": {
+  "theme": "shared",
+  "file": "themes/shared/burn/scorched_inner.png",
+  "size": [
+   128,
+   32
+  ],
+  "category": "burn_autotile",
+  "use": "Opsional: tepi SCORCHED halus di atas ground tema apa pun",
+  "new": true,
+  "note": "Sheet 4x1: notch NE,SE,SW,NW. Pakai saat index=15 tetapi tetangga diagonal itu kosong.",
+  "tile_size": 32,
+  "transparent": true
+ },
+ "regrowing_edges": {
+  "theme": "shared",
+  "file": "themes/shared/burn/regrowing_edges.png",
+  "size": [
+   128,
+   128
+  ],
+  "category": "burn_autotile",
+  "use": "Opsional: tepi REGROWING halus, bentuk sama dengan scorched",
+  "new": true,
+  "note": "Sheet 4x4. index = N(1)+E(2)+S(4)+W(8) untuk tetangga bermaterial sama; col=index%4,row=index//4.",
+  "tile_size": 32,
+  "transparent": true
+ },
+ "regrowing_inner": {
+  "theme": "shared",
+  "file": "themes/shared/burn/regrowing_inner.png",
+  "size": [
+   128,
+   32
+  ],
+  "category": "burn_autotile",
+  "use": "Opsional: tepi REGROWING halus, bentuk sama dengan scorched",
+  "new": true,
+  "note": "Sheet 4x1: notch NE,SE,SW,NW. Pakai saat index=15 tetapi tetangga diagonal itu kosong.",
+  "tile_size": 32,
+  "transparent": true
+ },
+ "forest_leaflitter_a": {
+  "theme": "forest",
+  "file": "themes/forest/decals/forest_leaflitter_a.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Serasah daun",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   4,
+   3,
+   30,
+   27
+  ]
+ },
+ "forest_grasstuft_a": {
+  "theme": "forest",
+  "file": "themes/forest/decals/forest_grasstuft_a.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Rumput hias (bukan target)",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   2,
+   3,
+   30,
+   28
+  ]
+ },
+ "tropical_beachgrass_a": {
+  "theme": "tropical",
+  "file": "themes/tropical/decals/tropical_beachgrass_a.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Rumput pantai jarang (bukan target)",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   5,
+   5,
+   27,
+   25
+  ]
+ },
+ "mining_drygrass_a": {
+  "theme": "mining",
+  "file": "themes/mining/decals/mining_drygrass_a.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Vegetasi kering (bukan target)",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   6,
+   12,
+   23,
+   26
+  ]
+ },
+ "forest_leaflitter_b": {
+  "theme": "forest",
+  "file": "themes/forest/decals/forest_leaflitter_b.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Serasah daun",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   4,
+   5,
+   28,
+   29
+  ]
+ },
+ "forest_grasstuft_b": {
+  "theme": "forest",
+  "file": "themes/forest/decals/forest_grasstuft_b.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Rumput hias (bukan target)",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   3,
+   3,
+   27,
+   25
+  ]
+ },
+ "tropical_beachgrass_b": {
+  "theme": "tropical",
+  "file": "themes/tropical/decals/tropical_beachgrass_b.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Rumput pantai jarang (bukan target)",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   6,
+   9,
+   28,
+   24
+  ]
+ },
+ "mining_drygrass_b": {
+  "theme": "mining",
+  "file": "themes/mining/decals/mining_drygrass_b.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Vegetasi kering (bukan target)",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   5,
+   4,
+   23,
+   18
+  ]
+ },
+ "forest_moss_patch": {
+  "theme": "forest",
+  "file": "themes/forest/decals/forest_moss_patch.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Bercak lumut",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   7,
+   7,
+   26,
+   26
+  ]
+ },
+ "forest_flowers": {
+  "theme": "forest",
+  "file": "themes/forest/decals/forest_flowers.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Bunga liar",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   4,
+   3,
+   24,
+   24
+  ]
+ },
+ "forest_twigs": {
+  "theme": "forest",
+  "file": "themes/forest/decals/forest_twigs.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Ranting kecil",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   10,
+   6,
+   28,
+   26
+  ]
+ },
+ "tropical_pebbles": {
+  "theme": "tropical",
+  "file": "themes/tropical/decals/tropical_pebbles.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Kerikil pantai",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   8,
+   6,
+   27,
+   20
+  ]
+ },
+ "tropical_shellgrit": {
+  "theme": "tropical",
+  "file": "themes/tropical/decals/tropical_shellgrit.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Pecahan kerang",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   5,
+   6,
+   28,
+   26
+  ]
+ },
+ "tropical_sandripple": {
+  "theme": "tropical",
+  "file": "themes/tropical/decals/tropical_sandripple.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Riak pasir",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   5,
+   6,
+   27,
+   26
+  ]
+ },
+ "tropical_footprints": {
+  "theme": "tropical",
+  "file": "themes/tropical/decals/tropical_footprints.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Jejak kaki di pasir",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   7,
+   3,
+   26,
+   27
+  ]
+ },
+ "tropical_seaweed": {
+  "theme": "tropical",
+  "file": "themes/tropical/decals/tropical_seaweed.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Rumput laut terdampar",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   9,
+   8,
+   24,
+   26
+  ]
+ },
+ "mining_pebbles": {
+  "theme": "mining",
+  "file": "themes/mining/decals/mining_pebbles.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Gravel lepas",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   6,
+   6,
+   28,
+   28
+  ]
+ },
+ "mining_cracks": {
+  "theme": "mining",
+  "file": "themes/mining/decals/mining_cracks.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Retakan tanah kering",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   5,
+   4,
+   26,
+   28
+  ]
+ },
+ "mining_frond_litter": {
+  "theme": "mining",
+  "file": "themes/mining/decals/mining_frond_litter.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Pelepah sawit kering",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   8,
+   10,
+   30,
+   26
+  ]
+ },
+ "mining_tiretrack_v": {
+  "theme": "mining",
+  "file": "themes/mining/decals/mining_tiretrack_v.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Jejak kendaraan vertikal",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "note": "Sengaja menyentuh tepi agar tersambung.",
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   8,
+   0,
+   24,
+   32
+  ]
+ },
+ "mining_tiretrack_h": {
+  "theme": "mining",
+  "file": "themes/mining/decals/mining_tiretrack_h.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Jejak kendaraan horizontal",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "note": "Sengaja menyentuh tepi agar tersambung.",
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   0,
+   8,
+   32,
+   24
+  ]
+ },
+ "mining_tiretrack_se": {
+  "theme": "mining",
+  "file": "themes/mining/decals/mining_tiretrack_se.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Tikungan jejak (menghubungkan sisi S dan E)",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "note": "Sengaja menyentuh tepi agar tersambung.",
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   8,
+   8,
+   32,
+   32
+  ]
+ },
+ "mining_tiretrack_sw": {
+  "theme": "mining",
+  "file": "themes/mining/decals/mining_tiretrack_sw.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Tikungan jejak (menghubungkan sisi S dan W)",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "note": "Sengaja menyentuh tepi agar tersambung.",
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   0,
+   8,
+   24,
+   32
+  ]
+ },
+ "mining_tiretrack_ne": {
+  "theme": "mining",
+  "file": "themes/mining/decals/mining_tiretrack_ne.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Tikungan jejak (menghubungkan sisi N dan E)",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "note": "Sengaja menyentuh tepi agar tersambung.",
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   8,
+   0,
+   32,
+   24
+  ]
+ },
+ "mining_tiretrack_nw": {
+  "theme": "mining",
+  "file": "themes/mining/decals/mining_tiretrack_nw.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Tikungan jejak (menghubungkan sisi N dan W)",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "note": "Sengaja menyentuh tepi agar tersambung.",
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   0,
+   0,
+   24,
+   24
+  ]
+ },
+ "mining_rail_h": {
+  "theme": "mining",
+  "file": "themes/mining/decals/mining_rail_h.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Rel lori tambang",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "note": "Sengaja menyentuh tepi agar tersambung.",
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   0,
+   7,
+   32,
+   25
+  ]
+ },
+ "mining_rail_v": {
+  "theme": "mining",
+  "file": "themes/mining/decals/mining_rail_v.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "decal",
+  "use": "Rel lori tambang",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "note": "Sengaja menyentuh tepi agar tersambung.",
+  "role": "ground",
+  "transparent": true,
+  "bbox": [
+   7,
+   0,
+   25,
+   32
+  ]
+ },
+ "forest_stump_mossy": {
+  "theme": "forest",
+  "file": "themes/forest/props/forest_stump_mossy.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "prop",
+  "use": "Tunggul berlumut",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "small",
+  "transparent": true,
+  "bbox": [
+   4,
+   8,
+   30,
+   30
+  ]
+ },
+ "forest_branch": {
+  "theme": "forest",
+  "file": "themes/forest/props/forest_branch.png",
+  "size": [
+   48,
+   32
+  ],
+  "category": "prop",
+  "use": "Dahan patah",
+  "new": true,
+  "anchor": [
+   24,
+   16
+  ],
+  "role": "mid",
+  "transparent": true,
+  "bbox": [
+   4,
+   5,
+   47,
+   29
+  ]
+ },
+ "forest_flowerbush": {
+  "theme": "forest",
+  "file": "themes/forest/props/forest_flowerbush.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "prop",
+  "use": "Semak berbunga",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "small",
+  "transparent": true,
+  "bbox": [
+   3,
+   6,
+   30,
+   29
+  ]
+ },
+ "forest_taro": {
+  "theme": "forest",
+  "file": "themes/forest/props/forest_taro.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "prop",
+  "use": "Daun lebar (talas hutan)",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "small",
+  "transparent": true,
+  "bbox": [
+   3,
+   4,
+   30,
+   30
+  ]
+ },
+ "forest_fern_large": {
+  "theme": "forest",
+  "file": "themes/forest/props/forest_fern_large.png",
+  "size": [
+   48,
+   48
+  ],
+  "category": "prop",
+  "use": "Pakis besar",
+  "new": true,
+  "anchor": [
+   24,
+   24
+  ],
+  "role": "mid",
+  "transparent": true,
+  "bbox": [
+   4,
+   5,
+   46,
+   42
+  ]
+ },
+ "tropical_pandan": {
+  "theme": "tropical",
+  "file": "themes/tropical/props/tropical_pandan.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "prop",
+  "use": "Pandan pantai",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "small",
+  "transparent": true,
+  "bbox": [
+   3,
+   2,
+   29,
+   30
+  ]
+ },
+ "tropical_hibiscus": {
+  "theme": "tropical",
+  "file": "themes/tropical/props/tropical_hibiscus.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "prop",
+  "use": "Semak kembang sepatu",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "small",
+  "transparent": true,
+  "bbox": [
+   3,
+   6,
+   30,
+   29
+  ]
+ },
+ "tropical_coconuts": {
+  "theme": "tropical",
+  "file": "themes/tropical/props/tropical_coconuts.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "prop",
+  "use": "Kelapa jatuh",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "small",
+  "transparent": true,
+  "bbox": [
+   4,
+   11,
+   29,
+   28
+  ]
+ },
+ "tropical_searock": {
+  "theme": "tropical",
+  "file": "themes/tropical/props/tropical_searock.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "prop",
+  "use": "Batu karang di air dangkal",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "small",
+  "transparent": true,
+  "bbox": [
+   5,
+   7,
+   28,
+   27
+  ]
+ },
+ "tropical_shell_cluster": {
+  "theme": "tropical",
+  "file": "themes/tropical/props/tropical_shell_cluster.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "prop",
+  "use": "Kumpulan kerang",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "small",
+  "transparent": true,
+  "bbox": [
+   4,
+   7,
+   28,
+   27
+  ]
+ },
+ "mining_palm_fruit": {
+  "theme": "mining",
+  "file": "themes/mining/props/mining_palm_fruit.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "prop",
+  "use": "Tandan buah sawit hasil panen",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "small",
+  "transparent": true,
+  "bbox": [
+   5,
+   9,
+   28,
+   28
+  ]
+ },
+ "mining_coal_pile": {
+  "theme": "mining",
+  "file": "themes/mining/props/mining_coal_pile.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "prop",
+  "use": "Timbunan batubara",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "small",
+  "transparent": true,
+  "bbox": [
+   3,
+   5,
+   30,
+   30
+  ]
+ },
+ "mining_mineral_cyan": {
+  "theme": "mining",
+  "file": "themes/mining/props/mining_mineral_cyan.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "prop",
+  "use": "Bongkahan mineral kristal",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "small",
+  "transparent": true,
+  "bbox": [
+   4,
+   5,
+   29,
+   30
+  ]
+ },
+ "mining_cart": {
+  "theme": "mining",
+  "file": "themes/mining/props/mining_cart.png",
+  "size": [
+   48,
+   32
+  ],
+  "category": "prop",
+  "use": "Lori berisi bijih (cocok di atas rel)",
+  "new": true,
+  "anchor": [
+   24,
+   16
+  ],
+  "role": "mid",
+  "transparent": true,
+  "bbox": [
+   6,
+   6,
+   42,
+   28
+  ]
+ },
+ "mining_excavator": {
+  "theme": "mining",
+  "file": "themes/mining/props/mining_excavator.png",
+  "size": [
+   64,
+   64
+  ],
+  "category": "prop",
+  "use": "Ekskavator (landmark tambang, cukup 1 per map)",
+  "new": true,
+  "anchor": [
+   32,
+   32
+  ],
+  "role": "big",
+  "transparent": true,
+  "bbox": [
+   7,
+   12,
+   61,
+   53
+  ]
+ },
+ "mining_crate": {
+  "theme": "mining",
+  "file": "themes/mining/props/mining_crate.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "prop",
+  "use": "Peti peralatan",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "small",
+  "transparent": true,
+  "bbox": [
+   4,
+   6,
+   28,
+   28
+  ]
+ },
+ "mining_barrels": {
+  "theme": "mining",
+  "file": "themes/mining/props/mining_barrels.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "prop",
+  "use": "Drum bahan bakar",
+  "new": true,
+  "anchor": [
+   16,
+   16
+  ],
+  "role": "small",
+  "transparent": true,
+  "bbox": [
+   3,
+   6,
+   29,
+   29
+  ]
+ },
+ "mining_fence": {
+  "theme": "mining",
+  "file": "themes/mining/props/mining_fence.png",
+  "size": [
+   48,
+   32
+  ],
+  "category": "prop",
+  "use": "Patok pembatas area galian",
+  "new": true,
+  "anchor": [
+   24,
+   16
+  ],
+  "role": "mid",
+  "transparent": true,
+  "bbox": [
+   5,
+   7,
+   44,
+   25
+  ]
+ },
+ "forest_backdrop_canopy": {
+  "theme": "forest",
+  "file": "themes/forest/backdrop/forest_backdrop_canopy.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "backdrop",
+  "use": "Tajuk rapat di luar arena",
+  "new": true,
+  "transparent": false
+ },
+ "tropical_backdrop_sea": {
+  "theme": "tropical",
+  "file": "themes/tropical/backdrop/tropical_backdrop_sea.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "backdrop",
+  "use": "Laut dalam di luar arena",
+  "new": true,
+  "transparent": false
+ },
+ "mining_backdrop_plantation": {
+  "theme": "mining",
+  "file": "themes/mining/backdrop/mining_backdrop_plantation.png",
+  "size": [
+   32,
+   32
+  ],
+  "category": "backdrop",
+  "use": "Kanopi sawit di luar arena",
+  "new": true,
+  "transparent": false
+ }
+}
